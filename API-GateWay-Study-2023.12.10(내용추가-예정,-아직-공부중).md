@@ -41,7 +41,12 @@ API Gateway에서 제공하는 API는 대표적으로 3종류가 있다.
 * 대표적으로 CRUD 메서드 동작을 일컫는다. CREATE(post), READ(get), UPDATE(put), DELETE(delete)
 * 그런데 이런 부분을 완벽하게 지키면서 개발하는 것은 현실적으로 어렵고, 또 추가 개발 비용대비 효과가 있는 것도 아니어서, 이미 많은 사람들이 해당 조건을 지키지 않아도 REST API라고 하기 때문에, HTTP API나 REST API를 거의 같은 의미로 사용하고 있는 현실이다. (물론 엄격하게는 다르다)
 
-![image](https://github.com/3D-Cloud-DoD/Wiki/assets/132136249/af6b99e6-7741-4057-b493-e0126a8654ef)
+![image](https://github.com/3D-Cloud-DoD/Wiki/assets/132136249/af6b99e6-7741-4057-b493-e0126a8654ef)  
+  
+Rest : HTTP URI(Uniform Resource Identifier)를 통해 자원(Resource)을 명시하고, HTTP Method(POST, GET, PUT, DELETE)를 통해 해당 자원에 대한 CRUD Operation을 적용하는 것을 의미한다.  
+* 즉, REST는 자원 기반의 구조(ROA, Resource Oriented Architecture) 설계의 중심에 Resource가 있고 HTTP Method를 통해 Resource를 처리하도록 설계된 아키텍쳐를 의미한다.
+* 웹 사이트의 이미지, 텍스트, DB 내용 등의 모든 자원에 고유한 ID인 HTTP URI를 부여한다.
+* CRUD OperationCreate : 생성(POST) Read : 조회(GET) Update : 수정(PUT) Delete : 삭제(DELETE) HEAD: header 정보 조회(HEAD)
 
 ## WEBSOCKET API
 * 요청을 받고 응답하는 REST API와 달리 WebSocket API는 클라이언트 앱과 백엔드 간의 양방향 통신을 지원한다.
@@ -68,7 +73,8 @@ But 새로운 페이지를 열 필요 없이 일부분만 수정할 수 있게 �
 * SNS, 멀티플레이어 게임, 증권 거래 사이트 등 실시간이 필요한 곳에 사용  
 * But 오래된 브라우저의 경우 지원하지 않기에 브라우저에 상관없이 실시간 웹을 구현할 수 있는 ***Soket.io***를 많이 사용
 
-[출처 : 웹 소켓 설명](https://inpa.tistory.com/entry/WEB-%F0%9F%8C%90-%EC%9B%B9-%EC%86%8C%EC%BC%93-Socket-%EC%97%AD%EC%82%AC%EB%B6%80%ED%84%B0-%EC%A0%95%EB%A6%AC)
+[출처 : Rest API](https://hahahoho5915.tistory.com/54)  
+[출처 : 웹 소켓 설명](https://inpa.tistory.com/entry/WEB-%F0%9F%8C%90-%EC%9B%B9-%EC%86%8C%EC%BC%93-Socket-%EC%97%AD%EC%82%AC%EB%B6%80%ED%84%B0-%EC%A0%95%EB%A6%AC)  
 [출처 : Gateway 간단설명](https://velog.io/@seeh_h/AWS-Lambda-API-Gateway%EB%A1%9C-API-%EB%A7%8C%EB%93%A4%EA%B8%B0)  
 [출처 : Gateway 종류설명](https://inpa.tistory.com/entry/AWS-%F0%9F%93%9A-API-Gateway-%EA%B0%9C%EB%85%90-%EA%B8%B0%EB%B3%B8-%EC%82%AC%EC%9A%A9%EB%B2%95-%EC%A0%95%EB%A6%AC)  
 [출처 : Gateway 동작방식](https://meetup.nhncloud.com/posts/270)
