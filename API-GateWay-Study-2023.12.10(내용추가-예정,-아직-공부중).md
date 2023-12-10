@@ -49,9 +49,26 @@ API Gateway에서 제공하는 API는 대표적으로 3종류가 있다.
 * 채팅 앱 및 스트리밍 대시보드와 같은 실시간 양방향 통신 애플리케이션을 구축하여 백엔드 서비스와 클라이언트 간의 메시지 전송을 처리하기위해 지속적인 연결을 유지한다.
 
 ![image](https://github.com/3D-Cloud-DoD/Wiki/assets/132136249/99e2a69f-7e48-47b5-b099-bc7ac59b2233)
+  
+## Web Soket 배경 및 HTTP, AJAX 간단 설명(우리는 REST API를 사용할 예정이라 간단하게만)
+  
+### HTTP : 하이퍼텍스트 방식의 정보를 교환하기 위한 하나의 규칙(HTML과 같은 문서를 전공하기 위해 사용)  
+But 사용자는 서버로부터 새로운 정보를 받아보기 위해서, 반드시 새로운 URL을 요청 ----> 무조건 페이지가 이동 되어야함  
+HTTPS : S는 Secured의 S 무슨 페이지를 요청, 제공 하는지 암호화  
+![image](https://github.com/3D-Cloud-DoD/Wiki/assets/132136249/09ddf683-bbc1-46d1-a131-caeb4d771825)
 
-[웹 소켓 설명(공부 필요)](https://inpa.tistory.com/entry/WEB-%F0%9F%8C%90-%EC%9B%B9-%EC%86%8C%EC%BC%93-Socket-%EC%97%AD%EC%82%AC%EB%B6%80%ED%84%B0-%EC%A0%95%EB%A6%AC)
+### AJAX : 동일한 웹페이지 내에서 DOM을 변경  
+사용자의 이벤트로부터 Javascript는 해당 이름과 내용이 쓰여진 DOM을 읽고 XMLHttpREquest 객체를 통해 웹서버에 해당 이름과 내용 전송 ---> 웹서버는 요청을 처리하고 XML, Text 혹은 JSON을 XMLHttpRequest 객체에 전송 그러면 Javascript가 해당 응답 정보를 DOM에 씀  
+But 새로운 페이지를 열 필요 없이 일부분만 수정할 수 있게 되었지만 HTTP로 통신하기 때문에 클라이언트의 요청이 있어야 서버로부터 응답을 받음
+![image](https://github.com/3D-Cloud-DoD/Wiki/assets/132136249/e1f0b064-7baf-4900-a91c-f81a9b28d7c5)
+  
+### WebSocket : HTML5 표준 기술로, 사용자의 브라우저와 서버 사이의 동적인 양방향 연결 채널을 구성
+* WebSocket 프로토콜은 접속 확립에 HTTP를 사용하지만, 그 후의 통신은 WebSocket 독자의 프로토콜로 이루어집니다. 또한, header가 상당히 작아 overhead가 적은 특징  
+* 장시간 접속을 전제로 하기 때문에, 접속한 상태라면 클라이언트나 서버로부터 데이터 송신이 가능  
+* SNS, 멀티플레이어 게임, 증권 거래 사이트 등 실시간이 필요한 곳에 사용  
+* But 오래된 브라우저의 경우 지원하지 않기에 브라우저에 상관없이 실시간 웹을 구현할 수 있는 ***Soket.io***를 많이 사용
 
+[출처 : 웹 소켓 설명](https://inpa.tistory.com/entry/WEB-%F0%9F%8C%90-%EC%9B%B9-%EC%86%8C%EC%BC%93-Socket-%EC%97%AD%EC%82%AC%EB%B6%80%ED%84%B0-%EC%A0%95%EB%A6%AC)
 [출처 : Gateway 간단설명](https://velog.io/@seeh_h/AWS-Lambda-API-Gateway%EB%A1%9C-API-%EB%A7%8C%EB%93%A4%EA%B8%B0)  
 [출처 : Gateway 종류설명](https://inpa.tistory.com/entry/AWS-%F0%9F%93%9A-API-Gateway-%EA%B0%9C%EB%85%90-%EA%B8%B0%EB%B3%B8-%EC%82%AC%EC%9A%A9%EB%B2%95-%EC%A0%95%EB%A6%AC)  
 [출처 : Gateway 동작방식](https://meetup.nhncloud.com/posts/270)
